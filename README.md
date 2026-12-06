@@ -38,7 +38,7 @@ These days, I'm channeling that curiosity into **open source projects** — buil
 - 🌱 Always learning — there's always another layer to peel back
 
 ---
-![Contribution Sparkline](https://ghstats.dev/api/sparkline?username=hoihky&theme=sakura&days=30&width=320&height=80)
+
 
 <div align="center">
 *If something here catches your eye, feel free to star a repo, open an issue, or say hello.*
